@@ -1,1 +1,1 @@
-![Tela principal](https://github.com/mauricioqvp/assets/blob/main/pedeReparo/pedeReparo_01.png)
+![Tela principal](https://github.com/mauricioqvp/assets/blob/3cc03bf03833f4b3b41d06bfd4a8e31352519e8b/pedeReparo/pedeReparo_01.png)
